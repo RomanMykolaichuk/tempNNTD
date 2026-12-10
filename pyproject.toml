@@ -4,10 +4,10 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "nntd-graph-lab"
-version = "0.1.0"
+version = "0.2.0"
 description = "Experimental research state graph laboratory"
 requires-python = ">=3.11"
-dependencies = ["networkx==3.4.2"]
+dependencies = ["networkx==3.4.2", "pydantic==2.10.6"]
 
 [project.optional-dependencies]
 dev = ["pytest==8.3.5"]
